@@ -1,0 +1,2 @@
+# foto-blur
+.
